@@ -1,6 +1,12 @@
 ## Overview
 This page details each section of style.css and includes general tips for customizing it.
 
+## General Tips
+### Psuedo-Elements
+You can arbitrarily inject content onto the page using `::before` and `::after` [pseudo-elements](https://www.w3schools.com/CSS/css_pseudo_elements.asp). This is how the background slides are added to the page. You can also use them to add text or other media. One particularly interesting idea would be to inject html5 video onto the page using the `content:url();` attribute inside of a pseudo-element. You can be particularly annoying by injecting audio into the page as well using the same attribute.
+
+These elements are by default relative to their parent, but you can absolutely position them if you want. 
+
 ## Style.css
 ### Top Menu Bar
 The first section is the MAL Control Strip. The main div here is `#mal\_control\_strip`
