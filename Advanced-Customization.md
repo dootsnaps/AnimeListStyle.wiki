@@ -80,3 +80,13 @@ An easy way to determine good values for `height` and `top` is using the inspect
 
 The final image in this section is the _bottom image_, contained in the `list_surround::after` pseudo-element. This one is tied to the bottom of the list, specifically the `#copyright` div. When you scroll to the bottom of the list, it will always be at the same position relative to the end of the list, no matter how long your list gets. It therefore acts as a sort of bookend image - if you are getting a gap between this image and the one before it, you may want to increase either of the images' `height`s to fill the gap.
 
+### Code for Making Hovered Elements Move Over and Get a Prefix Block Thing
+This section does exactly what the title says. When you hover a table row on the list, it indents the row and inserts a block of color (or an image!) right before it to indicate what row you're hovering. 
+
+You can change the color of this block with the `background-color` attribute under `tr:hover .td1:nth-of-type(1)::before,tr:hover .td2:nth-of-type(1)::before, tr:hover .category_totals::before`.
+
+To adjust the size of this block, set `padding-left` under `#list_surround > :not(.header_cw):not(.header_completed):not(.header_onhold):not(.header_dropped):not(.header_ptw) + table:hover:not(:first-of-type):not(.header_cw):not(.header_completed):not(.header_onhold):not(.header_dropped):not(.header_ptw)` to the desired width, then set `width` under `tr:hover .td1:nth-of-type(1)::before,tr:hover .td2:nth-of-type(1)::before, tr:hover .category_totals::before` to the same value.
+
+To adjust the transition speed, simply alter the `transition` attribute under `tr:hover .td1:nth-of-type(1)::before,tr:hover .td2:nth-of-type(1)::before, tr:hover .category_totals::before` and `.td1:nth-of-type(1)::before,.td2:nth-of-type(1)::before, .category_totals::before`. These can be different values as desired.
+
+
