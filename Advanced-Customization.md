@@ -5,8 +5,6 @@ This page details each section of style.css and includes general tips for custom
 ### Psuedo-Elements
 You can arbitrarily inject content onto the page using `::before` and `::after` [pseudo-elements](https://www.w3schools.com/CSS/css_pseudo_elements.asp). This is how the background slides are added to the page. You can also use them to add text or other media. One particularly interesting idea would be to inject html5 video onto the page using the `content:url();` attribute inside of a pseudo-element. 
 
-You can be particularly annoying by injecting audio into the page as well using the same attribute. For example, you could make a div produce a sound every time it is hovered.
-
 These elements are by default relative to their parent, but you can absolutely position them if you want. 
 
 ## Style.css
