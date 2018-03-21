@@ -89,4 +89,5 @@ To adjust the size of this block, set `padding-left` under `#list_surround > :no
 
 To adjust the transition speed, simply alter the `transition` attribute under `tr:hover .td1:nth-of-type(1)::before,tr:hover .td2:nth-of-type(1)::before, tr:hover .category_totals::before` and `.td1:nth-of-type(1)::before,.td2:nth-of-type(1)::before, .category_totals::before`. These can be different values as desired.
 
-
+### Miscellaneous
+This section contains a few random rules that you probably don't need to touch and adds a link to this github repository to the `#copyright` section.
