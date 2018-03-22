@@ -17,14 +17,14 @@ You can style links within the control strip with `#mal\_control\_strip a` and `
 
 The code: `#mal\_cs\_pic, #mal\_cs\_listinfo, #mal\_cs\_links {
   border-right: 0 none !important;
-}` removes the vertical separators from the bar for a cleaner look, comment it out if you want them back
+}` removes the vertical separators from the bar for a cleaner look, comment it out if you want them back.
 
 ### Body and List-Surround
 The `body` rules will apply to everything in the page unless otherwise specified. Here you can select a "backup" background image for the page which will display behind the scrolling background cards. If there is a gap in the cards you will see this background image behind it.
 
 You can specify a custom cursor for the whole page with `cursor:url() x y, auto;`, where x and y are the width and height of the cursor, respectively. A cursor for hovered links can also be specified under `a:hover, a:visited:hover`.
 
-The `#list-surround` div is the main container for your list. You'll need to adjust `padding-top` and `height` to fit your banner image.
+The `#list_surround` div is the main container for your list. You'll need to adjust `padding-top` and `height` to fit your banner image.
 
 ### Section Headers
 This section contains rules for the headers for each list section (Completed, Watching, etc...).
